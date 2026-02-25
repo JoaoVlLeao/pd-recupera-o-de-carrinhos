@@ -597,4 +597,4 @@ app.post('/webhook/yampi', async (req, res) => {
 });
 
 const PORT = process.env.PORT || 3000;
-app.listen(PORT, () => console.log(`👂 Webhook na porta ${PORT}`));
+app.listen(PORT, () => console.log(`👂 Webhook na porta ${PORT}`)); 
